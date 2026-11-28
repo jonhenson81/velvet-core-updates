@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "appId": "com.velvetcore.companion",
   "channel": "beta",
-  "versionCode": 94,
-  "versionName": "0.5.81-beta39",
+  "versionCode": 96,
+  "versionName": "0.5.83-beta41",
   "minAndroidSdk": 30,
   "supportedAbis": [
     "arm64-v8a"
   ],
-  "apkUrl": "https://github.com/jonhenson81/velvet-core-updates/releases/download/beta-0.5.81-beta39/Velvet-Core-Friend-Beta-0.5.81-beta39.apk",
-  "sha256": "c78115d925bb2949a82eaba4ac9d4a5df5e82de2436795064dfbff21be6ab15d",
+  "apkUrl": "https://github.com/jonhenson81/velvet-core-updates/releases/download/beta-0.5.83-beta41/app-debug.apk",
+  "sha256": "f551125316e1df11130e2623e69cecb8f0fa6eb96c3ab36329b0279f7205bfd2",
   "signingCertificateSha256": "efe6ef6fc5f1668b03ea8843524fae217bb16c9bd17127f5dcd96e79a07c728b",
-  "releaseNotes": "Friend-ready Velvet Core beta39 with companion chat, companion-specific learning, memory controls, and privacy safeguards.",
-  "publishedAt": "2026-11-17T02:28:35Z",
+  "releaseNotes": "Friend-ready Velvet Core beta41: companion-specific learning and memory controls, privacy safeguards, companion portraits, automatic device CPU-thread calibration, clearer chat performance diagnostics, and approved Beta update notifications. Installs as an in-place update when the existing app uses the same signing certificate; installation remains user-approved.",
+  "publishedAt": "2026-11-28T22:27:17Z",
   "mandatory": false
 }
