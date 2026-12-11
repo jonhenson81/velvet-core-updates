@@ -1,0 +1,21 @@
+name: Public Runner Allocation Probe
+
+on:
+  push:
+    branches:
+      - diagnostic/public-runner-probe-20261211
+
+permissions:
+  contents: read
+
+jobs:
+  public-standard-runner:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Report runner allocation
+        run: |
+          echo "Public repository runner allocation succeeded."
+          echo "Runner: $RUNNER_NAME"
+          echo "OS: $RUNNER_OS"
+          echo "Architecture: $RUNNER_ARCH"
